@@ -1,1 +1,2 @@
 Intial project code with A commit
+Code added by the remote developer with commit c
